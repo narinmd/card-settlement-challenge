@@ -14,6 +14,8 @@ export function calculateFee(amount, feeBps, feeRounding) {
 export function settle(feed) {
   const feeBps = BigInt(feed.feeBps);
   const feeRounding = BigInt(feed.feeRounding);
+  const refundWindowMs =
+    feed.refundWindowDays != null ? feed.refundWindowDays * 86400 * 1000 : null;
 
   const accountMap = new Map();
   for (const acc of feed.accounts) {
@@ -133,7 +135,13 @@ export function settle(feed) {
         rejected.push({ txId: tx.txId, reason: "unknown_original" });
         continue;
       }
-
+      if (
+        refundWindowMs !== null &&
+        atMs - origPurchase.atMs > refundWindowMs
+      ) {
+        rejected.push({ txId: tx.txId, reason: "out_of_window" });
+        continue;
+      }
       if (amount > origPurchase.remaining) {
         rejected.push({ txId: tx.txId, reason: "refund_exceeds" });
         continue;
