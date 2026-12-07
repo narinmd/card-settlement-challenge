@@ -1,0 +1,52 @@
+{
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 1000000,
+      "balance": 992500,
+      "feesPaid": 7500
+    }
+  ],
+  "fees": {
+    "collected": 7500
+  },
+  "applied": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "amount": 500000,
+      "fee": 7500
+    },
+    {
+      "txId": "R-1",
+      "type": "refund",
+      "amount": 300000,
+      "fee": 0
+    },
+    {
+      "txId": "R-2",
+      "type": "refund",
+      "amount": 200000,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "R-early",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-big",
+      "reason": "refund_exceeds"
+    },
+    {
+      "txId": "R-3",
+      "reason": "refund_exceeds"
+    }
+  ],
+  "totals": {
+    "topup": 0,
+    "purchase": 500000,
+    "refund": 500000
+  }
+}

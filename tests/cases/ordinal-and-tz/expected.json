@@ -1,0 +1,50 @@
+{
+  "accounts": [
+    {
+      "accountId": "B-1",
+      "openingBalance": 0,
+      "balance": 200000,
+      "feesPaid": 0
+    },
+    {
+      "accountId": "a-1",
+      "openingBalance": 0,
+      "balance": 39800,
+      "feesPaid": 200
+    }
+  ],
+  "fees": {
+    "collected": 200
+  },
+  "applied": [
+    {
+      "txId": "E-9",
+      "type": "topup",
+      "amount": 200000,
+      "fee": 0
+    },
+    {
+      "txId": "T-late-str",
+      "type": "topup",
+      "amount": 50000,
+      "fee": 0
+    },
+    {
+      "txId": "T-early-str",
+      "type": "purchase",
+      "amount": 10000,
+      "fee": 200
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "E-10",
+      "reason": "insufficient_funds"
+    }
+  ],
+  "totals": {
+    "topup": 250000,
+    "purchase": 10000,
+    "refund": 0
+  }
+}

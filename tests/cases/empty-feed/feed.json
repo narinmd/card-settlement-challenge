@@ -1,0 +1,11 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 1000
+    }
+  ],
+  "txs": []
+}

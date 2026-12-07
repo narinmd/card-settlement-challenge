@@ -1,0 +1,44 @@
+{
+  "feeBps": 100,
+  "feeRounding": 100,
+  "refundWindowDays": 30,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 1000000
+    }
+  ],
+  "txs": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 500000,
+      "at": "2026-04-02T12:15:00Z"
+    },
+    {
+      "txId": "R-exact",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 200000,
+      "originalTxId": "P-1",
+      "at": "2026-05-02T15:45:00+03:30"
+    },
+    {
+      "txId": "R-late",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 100000,
+      "originalTxId": "P-1",
+      "at": "2026-05-02T15:45:01+03:30"
+    },
+    {
+      "txId": "R-late-big",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 400000,
+      "originalTxId": "P-1",
+      "at": "2026-05-03T12:15:00Z"
+    }
+  ]
+}

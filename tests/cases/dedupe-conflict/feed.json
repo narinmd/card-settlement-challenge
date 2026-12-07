@@ -1,0 +1,75 @@
+{
+  "feeBps": 0,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 0
+    }
+  ],
+  "txs": [
+    {
+      "txId": "D-1",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 100000,
+      "at": "2026-04-01T10:00:00Z"
+    },
+    {
+      "txId": "D-1",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 100000,
+      "at": "2026-04-01T10:01:00Z"
+    },
+    {
+      "txId": "D-1",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 100000,
+      "at": "2026-04-01T10:02:00Z"
+    },
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 200000,
+      "at": "2026-04-01T10:03:00Z"
+    },
+    {
+      "txId": "D-2",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 200000,
+      "at": "2026-04-01T10:04:00Z"
+    },
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 200000,
+      "at": "2026-04-01T10:05:00Z"
+    },
+    {
+      "txId": "C-1tx",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 50000,
+      "at": "2026-04-01T10:06:00Z"
+    },
+    {
+      "txId": "C-1tx",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 60000,
+      "at": "2026-04-01T10:07:00Z"
+    },
+    {
+      "txId": "C-1tx",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 60000,
+      "at": "2026-04-01T10:08:00Z"
+    }
+  ]
+}

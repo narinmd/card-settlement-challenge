@@ -1,0 +1,44 @@
+{
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 100000,
+      "balance": 89849,
+      "feesPaid": 100
+    }
+  ],
+  "fees": {
+    "collected": 100
+  },
+  "applied": [
+    {
+      "txId": "T-4",
+      "type": "purchase",
+      "amount": 10051,
+      "fee": 100
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "T-1",
+      "reason": "unknown_account"
+    },
+    {
+      "txId": "T-2",
+      "reason": "invalid_amount"
+    },
+    {
+      "txId": "T-3",
+      "reason": "invalid_amount"
+    },
+    {
+      "txId": "T-5",
+      "reason": "unknown_original"
+    }
+  ],
+  "totals": {
+    "topup": 0,
+    "purchase": 10051,
+    "refund": 0
+  }
+}
