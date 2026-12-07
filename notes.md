@@ -2,6 +2,8 @@
 
 - اجرای `py selfcheck.py` و `bash test.sh` پس از هر تغییر.
 - آزمون‌های مرزی در `tests/cases/` شامل `fee-midpoint` (گرد کردن رو به بالا و موجودی دقیق)، `ordinal-and-tz` (آفست‌های زمانی و ترتیب کاراکتری)، `dedupe-conflict`، `refund-boundaries`، `refund-window` و `empty-feed` دستی بررسی و اجرا شدند.
+- با بازبینی مستقل روی `tests/cases/` مشخص شد مرزهای ترتیب حروف بزرگ/کوچک (`B-1`/`a-1`)، حساب بی‌تراکنش و `duplicate/conflict` با `originalTxId` غایب پوشش داده نشده بود؛ آزمون‌های `case-tiebreak-and-accounts` و `refund-null-original-dedupe` اضافه شدند.
+- در تطبیق کدهای رد در `src/settlement.mjs`، به‌هم‌ریختگی استخراج راست‌به‌چپ PDF (مثل `funds_insufficient`) با سند `.md` و `samples/*-expected.json` راستی‌آزمایی شد.
 
 ## یک تصمیم و دلیلش
 
