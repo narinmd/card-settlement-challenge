@@ -1,0 +1,26 @@
+{
+  "feeBps": 120,
+  "feeRounding": 50,
+  "refundWindowDays": 14,
+  "accounts": [
+    { "accountId": "R-1", "openingBalance": 1000000 },
+    { "accountId": "R-2", "openingBalance": 50000 },
+    { "accountId": "R-3", "openingBalance": 0 }
+  ],
+  "txs": [
+    { "txId": "K-01", "type": "topup", "accountId": "R-3", "amount": 400000, "at": "2026-05-01T09:00:00+03:30" },
+    { "txId": "K-02", "type": "purchase", "accountId": "R-1", "amount": 310000, "at": "2026-05-01T10:00:00+03:30" },
+    { "txId": "K-03", "type": "purchase", "accountId": "R-2", "amount": 52000, "at": "2026-05-01T11:00:00+03:30" },
+    { "txId": "K-04", "type": "topup", "accountId": "R-9", "amount": 100000, "at": "2026-05-01T12:00:00+03:30" },
+    { "txId": "K-05", "type": "topup", "accountId": "R-1", "amount": 0, "at": "2026-05-01T13:00:00+03:30" },
+    { "txId": "K-06", "type": "purchase", "accountId": "R-1", "amount": -5000, "at": "2026-05-01T14:00:00+03:30" },
+    { "txId": "K-02", "type": "purchase", "accountId": "R-1", "amount": 310000, "at": "2026-05-01T10:03:00+03:30" },
+    { "txId": "K-01", "type": "topup", "accountId": "R-3", "amount": 450000, "at": "2026-05-02T09:00:00+03:30" },
+    { "txId": "K-07", "type": "refund", "accountId": "R-1", "amount": 100000, "originalTxId": "K-99", "at": "2026-05-02T15:00:00+03:30" },
+    { "txId": "K-08", "type": "refund", "accountId": "R-1", "amount": 100000, "originalTxId": "K-02", "at": "2026-05-03T10:00:00+03:30" },
+    { "txId": "K-09", "type": "refund", "accountId": "R-1", "amount": 250000, "originalTxId": "K-02", "at": "2026-05-04T10:00:00+03:30" },
+    { "txId": "K-10", "type": "purchase", "accountId": "R-3", "amount": 150000, "at": "2026-05-06T17:40:00+03:30" },
+    { "txId": "K-11", "type": "refund", "accountId": "R-1", "amount": 50000, "originalTxId": "K-02", "at": "2026-05-20T10:00:00+03:30" },
+    { "txId": "K-12", "type": "refund", "accountId": "R-1", "amount": 300000, "originalTxId": "K-02", "at": "2026-05-25T10:00:00+03:30" }
+  ]
+}

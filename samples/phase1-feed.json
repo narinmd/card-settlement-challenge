@@ -1,0 +1,20 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    { "accountId": "C-1", "openingBalance": 2000000 },
+    { "accountId": "C-2", "openingBalance": 0 },
+    { "accountId": "C-3", "openingBalance": 500000 }
+  ],
+  "txs": [
+    { "txId": "T-1", "type": "topup", "accountId": "C-2", "amount": 1500000, "at": "2026-03-01T08:30:00+03:30" },
+    { "txId": "T-2", "type": "purchase", "accountId": "C-1", "amount": 645000, "at": "2026-03-01T12:10:00+03:30" },
+    { "txId": "T-3", "type": "purchase", "accountId": "C-2", "amount": 1520000, "at": "2026-03-02T19:45:00+03:30" },
+    { "txId": "T-4", "type": "purchase", "accountId": "C-2", "amount": 900000, "at": "2026-03-03T10:00:00+03:30" },
+    { "txId": "T-2", "type": "purchase", "accountId": "C-1", "amount": 645000, "at": "2026-03-01T12:12:00+03:30" },
+    { "txId": "T-5", "type": "refund", "accountId": "C-1", "amount": 200000, "originalTxId": "T-2", "at": "2026-03-05T16:20:00+03:30" },
+    { "txId": "T-6", "type": "topup", "accountId": "C-9", "amount": 100000, "at": "2026-03-06T09:15:00+03:30" },
+    { "txId": "T-4", "type": "purchase", "accountId": "C-2", "amount": 960000, "at": "2026-03-04T13:00:00+03:30" },
+    { "txId": "T-7", "type": "refund", "accountId": "C-2", "amount": 300000, "originalTxId": "T-4", "at": "2026-03-20T11:00:00+03:30" }
+  ]
+}

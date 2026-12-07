@@ -1,0 +1,80 @@
+{
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 2000000,
+      "balance": 1545300,
+      "feesPaid": 9700
+    },
+    {
+      "accountId": "C-2",
+      "openingBalance": 0,
+      "balance": 886500,
+      "feesPaid": 13500
+    },
+    {
+      "accountId": "C-3",
+      "openingBalance": 500000,
+      "balance": 500000,
+      "feesPaid": 0
+    }
+  ],
+  "fees": {
+    "collected": 23200
+  },
+  "applied": [
+    {
+      "txId": "T-1",
+      "type": "topup",
+      "amount": 1500000,
+      "fee": 0
+    },
+    {
+      "txId": "T-2",
+      "type": "purchase",
+      "amount": 645000,
+      "fee": 9700
+    },
+    {
+      "txId": "T-4",
+      "type": "purchase",
+      "amount": 900000,
+      "fee": 13500
+    },
+    {
+      "txId": "T-5",
+      "type": "refund",
+      "amount": 200000,
+      "fee": 0
+    },
+    {
+      "txId": "T-7",
+      "type": "refund",
+      "amount": 300000,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "T-2",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "T-3",
+      "reason": "insufficient_funds"
+    },
+    {
+      "txId": "T-4",
+      "reason": "conflict"
+    },
+    {
+      "txId": "T-6",
+      "reason": "unknown_account"
+    }
+  ],
+  "totals": {
+    "topup": 1500000,
+    "purchase": 1545000,
+    "refund": 500000
+  }
+}

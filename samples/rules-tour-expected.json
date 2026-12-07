@@ -1,0 +1,98 @@
+{
+  "accounts": [
+    {
+      "accountId": "R-1",
+      "openingBalance": 1000000,
+      "balance": 786300,
+      "feesPaid": 3700
+    },
+    {
+      "accountId": "R-2",
+      "openingBalance": 50000,
+      "balance": 50000,
+      "feesPaid": 0
+    },
+    {
+      "accountId": "R-3",
+      "openingBalance": 0,
+      "balance": 248200,
+      "feesPaid": 1800
+    }
+  ],
+  "fees": {
+    "collected": 5500
+  },
+  "applied": [
+    {
+      "txId": "K-01",
+      "type": "topup",
+      "amount": 400000,
+      "fee": 0
+    },
+    {
+      "txId": "K-02",
+      "type": "purchase",
+      "amount": 310000,
+      "fee": 3700
+    },
+    {
+      "txId": "K-08",
+      "type": "refund",
+      "amount": 100000,
+      "fee": 0
+    },
+    {
+      "txId": "K-10",
+      "type": "purchase",
+      "amount": 150000,
+      "fee": 1800
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "K-02",
+      "reason": "duplicate"
+    },
+    {
+      "txId": "K-03",
+      "reason": "insufficient_funds"
+    },
+    {
+      "txId": "K-04",
+      "reason": "unknown_account"
+    },
+    {
+      "txId": "K-05",
+      "reason": "invalid_amount"
+    },
+    {
+      "txId": "K-06",
+      "reason": "invalid_amount"
+    },
+    {
+      "txId": "K-01",
+      "reason": "conflict"
+    },
+    {
+      "txId": "K-07",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "K-09",
+      "reason": "refund_exceeds"
+    },
+    {
+      "txId": "K-11",
+      "reason": "out_of_window"
+    },
+    {
+      "txId": "K-12",
+      "reason": "out_of_window"
+    }
+  ],
+  "totals": {
+    "topup": 400000,
+    "purchase": 460000,
+    "refund": 100000
+  }
+}
