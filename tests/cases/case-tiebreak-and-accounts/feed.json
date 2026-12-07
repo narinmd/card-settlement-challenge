@@ -1,0 +1,42 @@
+{
+  "feeBps": 0,
+  "feeRounding": 1,
+  "accounts": [
+    {
+      "accountId": "a-1",
+      "openingBalance": 3000
+    },
+    {
+      "accountId": "E-9",
+      "openingBalance": 2000
+    },
+    {
+      "accountId": "Z-idle",
+      "openingBalance": 5000
+    },
+    {
+      "accountId": "E-10",
+      "openingBalance": 0
+    },
+    {
+      "accountId": "B-1",
+      "openingBalance": 1000
+    }
+  ],
+  "txs": [
+    {
+      "txId": "a-1",
+      "type": "topup",
+      "accountId": "E-10",
+      "amount": 100000,
+      "at": "2026-04-01T10:00:00Z"
+    },
+    {
+      "txId": "B-1",
+      "type": "purchase",
+      "accountId": "E-10",
+      "amount": 50000,
+      "at": "2026-04-01T10:00:00Z"
+    }
+  ]
+}
