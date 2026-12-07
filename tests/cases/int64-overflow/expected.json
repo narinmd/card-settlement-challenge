@@ -1,0 +1,33 @@
+{
+  "accounts": [
+    {
+      "accountId": "BIG-1",
+      "openingBalance": 1000000000,
+      "balance": 780000001,
+      "feesPaid": 20000000
+    }
+  ],
+  "fees": {
+    "collected": 20000000
+  },
+  "applied": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "amount": 100000000,
+      "fee": 10000000
+    },
+    {
+      "txId": "P-2",
+      "type": "purchase",
+      "amount": 99999999,
+      "fee": 10000000
+    }
+  ],
+  "rejected": [],
+  "totals": {
+    "topup": 0,
+    "purchase": 199999999,
+    "refund": 0
+  }
+}

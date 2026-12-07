@@ -1,0 +1,26 @@
+{
+  "feeBps": 1000,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "BIG-1",
+      "openingBalance": 1000000000
+    }
+  ],
+  "txs": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "BIG-1",
+      "amount": 100000000,
+      "at": "2026-04-01T10:00:00Z"
+    },
+    {
+      "txId": "P-2",
+      "type": "purchase",
+      "accountId": "BIG-1",
+      "amount": 99999999,
+      "at": "2026-04-01T10:01:00Z"
+    }
+  ]
+}

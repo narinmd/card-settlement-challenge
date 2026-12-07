@@ -1,0 +1,33 @@
+{
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 200000,
+      "balance": 198500,
+      "feesPaid": 1500
+    }
+  ],
+  "fees": {
+    "collected": 1500
+  },
+  "applied": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "amount": 100000,
+      "fee": 1500
+    },
+    {
+      "txId": "R-old",
+      "type": "refund",
+      "amount": 100000,
+      "fee": 0
+    }
+  ],
+  "rejected": [],
+  "totals": {
+    "topup": 0,
+    "purchase": 100000,
+    "refund": 100000
+  }
+}

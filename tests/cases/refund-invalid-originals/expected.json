@@ -1,0 +1,80 @@
+{
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 500000,
+      "balance": 400000,
+      "feesPaid": 0
+    },
+    {
+      "accountId": "C-2",
+      "openingBalance": 100000,
+      "balance": 100000,
+      "feesPaid": 0
+    }
+  ],
+  "fees": {
+    "collected": 0
+  },
+  "applied": [
+    {
+      "txId": "T-top",
+      "type": "topup",
+      "amount": 100000,
+      "fee": 0
+    },
+    {
+      "txId": "P-ok",
+      "type": "purchase",
+      "amount": 200000,
+      "fee": 0
+    },
+    {
+      "txId": "R-ok",
+      "type": "refund",
+      "amount": 50000,
+      "fee": 0
+    },
+    {
+      "txId": "P-2",
+      "type": "purchase",
+      "amount": 50000,
+      "fee": 0
+    }
+  ],
+  "rejected": [
+    {
+      "txId": "P-fail",
+      "reason": "insufficient_funds"
+    },
+    {
+      "txId": "R-missing",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-to-topup",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-to-refund",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-to-failed",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "R-wrong-acc",
+      "reason": "unknown_original"
+    },
+    {
+      "txId": "F-1",
+      "reason": "unknown_original"
+    }
+  ],
+  "totals": {
+    "topup": 100000,
+    "purchase": 250000,
+    "refund": 50000
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "feeBps": 0,
+  "feeRounding": 1,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 500000
+    },
+    {
+      "accountId": "C-2",
+      "openingBalance": 100000
+    }
+  ],
+  "txs": [
+    {
+      "txId": "T-top",
+      "type": "topup",
+      "accountId": "C-1",
+      "amount": 100000,
+      "at": "2026-04-01T10:00:00Z"
+    },
+    {
+      "txId": "P-ok",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 200000,
+      "at": "2026-04-01T10:01:00Z"
+    },
+    {
+      "txId": "P-fail",
+      "type": "purchase",
+      "accountId": "C-2",
+      "amount": 200000,
+      "at": "2026-04-01T10:02:00Z"
+    },
+    {
+      "txId": "R-ok",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 50000,
+      "originalTxId": "P-ok",
+      "at": "2026-04-01T10:03:00Z"
+    },
+    {
+      "txId": "R-missing",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 10000,
+      "at": "2026-04-01T10:04:00Z"
+    },
+    {
+      "txId": "R-to-topup",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 10000,
+      "originalTxId": "T-top",
+      "at": "2026-04-01T10:05:00Z"
+    },
+    {
+      "txId": "R-to-refund",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 10000,
+      "originalTxId": "R-ok",
+      "at": "2026-04-01T10:06:00Z"
+    },
+    {
+      "txId": "R-to-failed",
+      "type": "refund",
+      "accountId": "C-2",
+      "amount": 10000,
+      "originalTxId": "P-fail",
+      "at": "2026-04-01T10:07:00Z"
+    },
+    {
+      "txId": "R-wrong-acc",
+      "type": "refund",
+      "accountId": "C-2",
+      "amount": 10000,
+      "originalTxId": "P-ok",
+      "at": "2026-04-01T10:08:00Z"
+    },
+    {
+      "txId": "F-1",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 10000,
+      "originalTxId": "P-2",
+      "at": "2026-04-01T10:09:00Z"
+    },
+    {
+      "txId": "P-2",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 50000,
+      "at": "2026-04-01T10:09:00Z"
+    }
+  ]
+}

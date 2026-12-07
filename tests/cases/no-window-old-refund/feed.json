@@ -1,0 +1,27 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 200000
+    }
+  ],
+  "txs": [
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 100000,
+      "at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "txId": "R-old",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 100000,
+      "originalTxId": "P-1",
+      "at": "2026-10-01T00:00:00Z"
+    }
+  ]
+}

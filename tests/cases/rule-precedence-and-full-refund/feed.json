@@ -1,0 +1,34 @@
+{
+  "feeBps": 150,
+  "feeRounding": 100,
+  "accounts": [
+    {
+      "accountId": "C-1",
+      "openingBalance": 152300
+    }
+  ],
+  "txs": [
+    {
+      "txId": "U-bad",
+      "type": "topup",
+      "accountId": "C-404",
+      "amount": -100,
+      "at": "2026-04-01T10:00:00Z"
+    },
+    {
+      "txId": "P-1",
+      "type": "purchase",
+      "accountId": "C-1",
+      "amount": 150000,
+      "at": "2026-04-01T10:01:00Z"
+    },
+    {
+      "txId": "R-1",
+      "type": "refund",
+      "accountId": "C-1",
+      "amount": 150000,
+      "originalTxId": "P-1",
+      "at": "2026-04-01T10:02:00Z"
+    }
+  ]
+}
